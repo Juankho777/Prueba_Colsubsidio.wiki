@@ -3,14 +3,14 @@
 ## Estructura de Datos
 
 ### Dataset Principal (train.csv)
-- **Registros**: 25,847 clientes
+- **Registros**: 50.000
 - **Variables**: 22 columnas
 - **Período**: Datos históricos hasta corte de análisis
 - **Target**: Variable binaria (0=No Fuga, 1=Fuga)
 - **Desbalance**: Ratio 34:1 (No Fuga:Fuga)
 
 ### Dataset de Prueba (test.csv)
-- **Registros**: 8,616 clientes
+- **Registros**: 5.000
 - **Variables**: 20 columnas (sin target ni retención)
 - **Propósito**: Evaluación final del modelo
 
